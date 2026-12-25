@@ -546,7 +546,7 @@ function drawhero(t){const c=hx,p=sky[mode],n=mode=="night";c.drawimage(base,0,0
   if(n)stars(c,hw,44,90,t,2);
   waves(c,0,sea+3,hw,hh-sea-3,p.wave,t,70,6);
   // clouds
-  if(mode!="night")for(const[x,y,w,s]of[[40,34,26,.12],[250,14,34,.18],[430,40,24,.1]]){const x=mod(x+t*s,hw+60)-50,f=mode=="sunset"?"#ffc9a8":mode=="rain"?"#d0d8da":"#fff";r(c,x,y,w,3,f);r(c,x+5,y-3,w-14,3,f);r(c,x+9,y-5,w-24,2,f)}
+  if(mode!="night")for(const[cx,cy,cw,cs]of[[40,34,26,.12],[250,14,34,.18],[430,40,24,.1]]){const x=mod(cx+t*cs,hw+60)-50,f=mode=="sunset"?"#ffc9a8":mode=="rain"?"#d0d8da":"#fff";r(c,x,cy,cw,3,f);r(c,x+5,cy-3,cw-14,3,f);r(c,x+9,cy-5,cw-24,2,f)}
   // seabus
   const sx=mod(330-t*.35,hw+40)-20,sy=sea+13;r(c,sx,sy-6,22,3,n?"#c4cdf0":"#fff");r(c,sx+2,sy-5,18,1,n?"#ffd766":"#2d5f86");r(c,sx-1,sy-3,24,2,"#e8b53a");r(c,sx,sy-1,22,2,"#24476b");r(c,sx+22,sy+1,6,1,p.wave);
   // float plane
